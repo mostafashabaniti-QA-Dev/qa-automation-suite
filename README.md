@@ -2,6 +2,10 @@
 
 A small test suite that keeps my QA work in code: API tests with RestAssured, one Selenium UI test, and a JMeter load plan. Everything runs against local fixtures, so `mvn test` needs no internet and no running server, and gives the same result every time.
 
+![The suite running](docs/preview.gif)
+
+**[Full demo (MP4)](docs/demo.mp4)**
+
 ## What this repo demonstrates
 
 - API testing with RestAssured and JUnit 5: status codes, response bodies, headers, and a JSON schema contract check.
