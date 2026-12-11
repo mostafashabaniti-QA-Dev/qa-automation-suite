@@ -1,0 +1,27 @@
+# Build output
+target/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# JMeter results and logs
+*.jtl
+jmeter.log
+report/
+apache-jmeter-*/
+
+# Test artefacts
+screenshots/
+*.log
+hs_err_pid*
+
+# OS
+.DS_Store
+Thumbs.db
